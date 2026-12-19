@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Radar de Ofertas — projeto pessoal em desenvolvimento para monitoramento de preços e identificação de promoções.">
+  <title>Radar de Ofertas do Natan</title>
+  <style>
+    :root { color-scheme: dark; --yellow:#ffc400; --bg:#090909; --panel:#171717; --muted:#b8b8b8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Inter, system-ui, Arial, sans-serif; background: radial-gradient(circle at 50% 0%, #342600 0, var(--bg) 48%); color:#fff; }
+    main { width:min(920px, calc(100% - 32px)); margin:0 auto; padding:54px 0 40px; }
+    header { display:flex; align-items:center; gap:28px; flex-wrap:wrap; justify-content:center; text-align:center; }
+    header img { width:min(220px, 55vw); height:auto; border-radius:22px; }
+    h1 { font-size:clamp(2rem, 6vw, 3.5rem); line-height:1.05; margin:0 0 14px; }
+    h1 span { color:var(--yellow); }
+    p { color:var(--muted); line-height:1.65; }
+    .status { display:inline-block; border:1px solid #806300; color:var(--yellow); border-radius:999px; padding:7px 12px; font-size:.85rem; margin-bottom:16px; }
+    section { margin-top:34px; background:rgba(23,23,23,.92); border:1px solid #333; border-radius:18px; padding:26px; }
+    h2 { margin:0 0 12px; font-size:1.35rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; margin-top:20px; }
+    .item { background:#202020; border:1px solid #383838; border-radius:13px; padding:18px; }
+    .item b { display:block; color:var(--yellow); margin-bottom:7px; }
+    footer { text-align:center; margin-top:30px; color:#888; font-size:.85rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="Logo Radar de Ofertas do Natan">
+    <div>
+      <div class="status">Projeto em desenvolvimento</div>
+      <h1>Radar de <span>Ofertas</span></h1>
+      <p>Um projeto pessoal para acompanhar produtos, observar variações de preços e identificar promoções no Mercado Livre.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Sobre o projeto</h2>
+    <p>O Radar de Ofertas pretende reunir informações públicas de produtos e anúncios do Mercado Livre para ajudar a identificar oportunidades de compra. As ofertas selecionadas poderão ser organizadas e compartilhadas em um grupo de WhatsApp, com preço observado, informações do produto e link para o anúncio.</p>
+  </section>
+
+  <section>
+    <h2>Como a solução está planejada</h2>
+    <div class="grid">
+      <div class="item"><b>01 · Pesquisa</b><p>Consultar produtos e informações de anúncios disponíveis pela API do Mercado Livre.</p></div>
+      <div class="item"><b>02 · Monitoramento</b><p>Acompanhar preços observados e comparar registros ao longo do tempo.</p></div>
+      <div class="item"><b>03 · Seleção</b><p>Identificar ofertas relevantes usando critérios de preço e variação.</p></div>
+      <div class="item"><b>04 · Compartilhamento</b><p>Preparar publicações com detalhes e links dos produtos para divulgação em grupo.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Estado atual</h2>
+    <p>Esta é uma página de apresentação do projeto. A integração com as APIs, o monitoramento automático e o compartilhamento de ofertas ainda estão em desenvolvimento. A aplicação será utilizada pelo seu responsável e não pretende alterar anúncios, preços ou dados de vendedores.</p>
+  </section>
+
+  <footer>Radar de Ofertas do Natan · Página de apresentação do projeto</footer>
+</main>
+</body>
+</html>
